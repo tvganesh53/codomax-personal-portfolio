@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T V Ganesh | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">GANESH<span>.</span></a>
+
+      <button class="menu-btn" id="menu-btn">☰</button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="intro">HELLO, I'M</p>
+        <h1>T V <span>GANESH</span></h1>
+        <h2>Computer Science Student & Developer</h2>
+        <p class="description">
+          I am passionate about building web applications,
+          exploring Artificial Intelligence and solving
+          real-world problems through technology.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">Explore Projects</a>
+          <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="profile-circle">TG</div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <p class="section-label">GET TO KNOW ME</p>
+      <h2>About <span>Me</span></h2>
+      <p class="section-text">
+        I am a Computer Science and Engineering student
+        interested in Full Stack Development, Artificial
+        Intelligence and Machine Learning. I enjoy learning
+        new technologies, developing practical projects and
+        improving my programming skills.
+      </p>
+    </section>
+
+    <section id="education" class="section">
+      <p class="section-label">MY BACKGROUND</p>
+      <h2>My <span>Education</span></h2>
+      <div class="card">
+        <h3>B.E. Computer Science and Engineering</h3>
+        <p>Chennai Institute of Technology</p>
+        <p>Undergraduate Student</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <p class="section-label">WHAT I KNOW</p>
+      <h2>Technical <span>Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">React</div>
+        <div class="skill">Machine Learning</div>
+        <div class="skill">Artificial Intelligence</div>
+        <div class="skill">FastAPI</div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <p class="section-label">MY WORK</p>
+      <h2>My <span>Projects</span></h2>
+      <div class="projects-grid">
+        <div class="card">
+          <h3>AI Financial Fraud Detection</h3>
+          <p>
+            A machine learning project designed to
+            identify suspicious financial transactions.
+          </p>
+          <span class="tag">Python | XGBoost | ML</span>
+        </div>
+
+        <div class="card">
+          <h3>Herb-Drug Interaction Prediction</h3>
+          <p>
+            An AI-based approach to predicting potential
+            interactions between herbs and medicines.
+          </p>
+          <span class="tag">NLP | PharmBERT | GNN</span>
+        </div>
+
+        <div class="card">
+          <h3>EscrowPilot 360</h3>
+          <p>
+            An AI-powered escrow concept for managing
+            freelance project milestones and evidence.
+          </p>
+          <span class="tag">React | FastAPI | AI</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <p class="section-label">LET'S CONNECT</p>
+      <h2>Contact <span>Me</span></h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <p id="form-message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 T V Ganesh | Personal Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
